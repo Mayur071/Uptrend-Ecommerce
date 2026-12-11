@@ -85,5 +85,7 @@ mvnw.cmd spring-boot:run
 ./mvnw spring-boot:run
 ```
 
+## 🎯 Project Objective
 
+The objective of UpTrend is to develop a structured e-commerce application using Java and Spring Boot while understanding the core concepts of backend development, application architecture, and online shopping workflows.
 
